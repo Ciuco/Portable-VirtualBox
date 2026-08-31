@@ -2,12 +2,12 @@
 ; Author         : Michael Meyer (michaelm_007) et al.
 ; e-Mail         : email.address@gmx.de
 ; License        : http://creativecommons.org/licenses/by-nc-sa/3.0/
-; Version        : 6.4.9.1
+; Version        : 7.2.16.0
 ; Download       : http://www.vbox.me
 ; Support        : http://www.win-lite.de/wbb/index.php?page=Board&boardID=153
 
-#AutoIt3Wrapper_Res_Fileversion=6.4.9.1
-#AutoIt3Wrapper_Res_ProductVersion=6.4.9.1
+#AutoIt3Wrapper_Res_Fileversion=7.2.16.0
+#AutoIt3Wrapper_Res_ProductVersion=7.2.16.0
 #AutoIt3Wrapper_Icon=VirtualBox.ico
 #AutoIt3Wrapper_Compression=4
 #AutoIt3Wrapper_Compile_both=Y
@@ -36,7 +36,7 @@ TraySetClick (16)
 TraySetState ()
 TraySetToolTip ("Portable-VirtualBox")
 
-Global $version = "6.4.9.1"
+Global $version = "7.2.16.0"
 Global $var1 = @ScriptDir&"\data\settings\settings.ini"
 Global $var2 = @ScriptDir&"\data\language\"
 Global $var3 = @ScriptDir&"\data\settings\vboxinstall.ini"
@@ -93,9 +93,9 @@ EndIf
 If NOT FileExists ($var3) Then
 DirCreate (@ScriptDir&"\data\settings")
 FileInstall("i_data\settings\SplashScreen.jpg", "data\settings\SplashScreen.jpg")
-IniWrite ($var3, "download", "key1", "http://download.virtualbox.org/virtualbox/7.0.20/VirtualBox-7.0.20-163906-Win.exe")
-IniWrite ($var3, "download", "key2", "http://download.virtualbox.org/virtualbox/7.0.20/Oracle_VM_VirtualBox_Extension_Pack-7.0.20.vbox-extpack")
-IniWrite ($var3, "download", "update", "http://www.vbox.me/update/")
+IniWrite ($var3, "download", "key1", "https://download.virtualbox.org/virtualbox/7.2.16/VirtualBox-7.2.16-174877-Win.exe")
+IniWrite ($var3, "download", "key2", "https://download.virtualbox.org/virtualbox/7.2.16/Oracle_VirtualBox_Extension_Pack-7.2.16.vbox-extpack")
+IniWrite ($var3, "download", "update", "")
 IniWrite ($var3, "startvbox", "key", "1")
 EndIf
 
